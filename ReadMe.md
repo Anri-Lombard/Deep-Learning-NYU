@@ -1,5 +1,9 @@
 # NYU Deep Learning (Spring 2020), worked through in PyTorch
 
+> [!NOTE]
+> These are older study notes kept here for reference.
+> For current ML tools and open models, see [tokentax](https://github.com/Anri-Lombard/tokentax), [sallm](https://github.com/Anri-Lombard/sallm), and [@Anri-Lombard](https://github.com/Anri-Lombard).
+
 My notebooks, slides and notes from working through **NYU DS-GA 1008 Deep Learning** taught by
 [Yann LeCun](http://yann.lecun.com/) and [Alfredo Canziani](https://atcold.github.io/), organised by course week.
 
